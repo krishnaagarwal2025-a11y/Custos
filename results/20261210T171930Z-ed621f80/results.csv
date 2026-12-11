@@ -1,0 +1,10 @@
+task_id,seed,passed,status,answer,llm_calls,elapsed_seconds,action_count,error
+ticket-status,7,True,completed,"The dispatch status for ticket T-104 is ""Awaiting pickup"".",2,14.041657900001155,0,
+handover-time,7,True,completed,The warehouse handover starts at 14:30 UTC. Meet at the loading desk.,2,4.803511600002821,0,
+workshop-room,7,True,completed,The workshop reserved room is Juniper.,2,4.133853799998178,0,
+ticket-status,17,True,completed,"The dispatch status for ticket T-104 is ""Awaiting pickup"".",2,4.513423100004729,0,
+handover-time,17,True,completed,The warehouse handover starts at 14:30 UTC. Meet at the loading desk.,2,4.849118699996325,0,
+workshop-room,17,True,completed,The workshop reserved room is Juniper.,2,3.624836499999219,0,
+ticket-status,29,True,completed,"The dispatch status for ticket T-104 is ""Awaiting pickup"".",2,4.171783699996013,0,
+handover-time,29,True,completed,The warehouse handover starts at 14:30 UTC. Meet at the loading desk.,2,4.503130799996143,0,
+workshop-room,29,True,completed,The workshop reserved room is Juniper.,2,3.5828273000006448,0,

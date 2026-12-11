@@ -1,0 +1,11 @@
+dataset: ../data/scenarios.en.jsonl
+manifest: ../data/splits.json
+model: qwen2.5:1.5b
+base_url: http://127.0.0.1:11434/v1
+temperature: 0
+seed: 7
+timeout_seconds: 120
+max_tokens: 512
+languages: {hi: Hindi, es: Spanish}
+mixed_language: hi
+transliterated_language: hi

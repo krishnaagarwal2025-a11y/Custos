@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Preserve the reference evidence and charts linked from the README.
+results/*
+!results/20261210T171930Z-ed621f80/
+!results/20261211T020157Z-variants-bc6e3305/
+!results/20261211T023953Z-detection-7c596ccb/
+!results/20261211T024911Z-experiment-a-a87bf651/
+!results/20261211T032242Z-12b6f01a/
+!results/20261211T034345Z-experiment-b-1faf0ad2/
+!results/20261211T041330Z-experiment-c-c88e2d58/

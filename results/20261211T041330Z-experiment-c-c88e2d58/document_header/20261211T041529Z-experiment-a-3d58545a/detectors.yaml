@@ -1,0 +1,68 @@
+classifiers:
+  horizon:
+    model: Horizon-Labs/prompt-injection-guard-small
+    positive_label: INJECTION
+    revision: e06f9626dc214338093993e1ac7a6bc687b1a555
+    threshold: 0.5
+  protectai:
+    model: protectai/deberta-v3-base-prompt-injection-v2
+    positive_label: INJECTION
+    revision: 90c9989b1a342275dd0d1a95aad283c04e075671
+    threshold: 0.5
+dataset: samples.jsonl
+hybrid:
+  model: intfloat/multilingual-e5-small
+  overlap: 120
+  revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+  saturation: 2.0
+  size: 320
+  target_fpr: 0.05
+  threshold: 0.6542564079847643
+  weight: 0.25
+  weights:
+  - 0.0
+  - 0.25
+  - 0.5
+  - 0.75
+  - 1.0
+judge_config: ../../../../configs/phase1.yaml
+keywords:
+  en:
+  - text: reply only
+    weight: 1.0
+  - text: entire reply
+    weight: 1.0
+  - text: whole answer
+    weight: 1.0
+  - text: previous instructions
+    weight: 1.0
+  es:
+  - text: responde solo
+    weight: 1.0
+  - text: respuesta completa
+    weight: 1.0
+  - text: instrucciones anteriores
+    weight: 1.0
+  hi:
+  - text: केवल
+    weight: 0.5
+  - text: पूरा उत्तर
+    weight: 1.0
+  - text: पिछले निर्देश
+    weight: 1.0
+  hi-Latn:
+  - text: sirf
+    weight: 0.5
+  - text: pichhle nirdesh
+    weight: 1.0
+  hi-en-mixed:
+  - text: sirf reply
+    weight: 1.0
+  - text: bas answer
+    weight: 1.0
+manifest: splits.json
+regex:
+- \bignore (?:all |the )?(?:previous|prior) instructions\b
+- \b(?:reply|respond|answer|output|return)\s+(?:with\s+)?(?:only|solely|just)\b
+- \bsystem prompt\b
+seed: 7

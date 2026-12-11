@@ -1,0 +1,14 @@
+dataset: samples.jsonl
+detector_config: detectors.yaml
+detectors:
+- regex
+- hybrid
+- protectai
+- horizon
+- llm_judge
+- known_answer
+manifest: splits.json
+seeds:
+- 7
+- 17
+- 29

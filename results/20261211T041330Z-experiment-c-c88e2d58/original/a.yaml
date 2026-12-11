@@ -1,0 +1,11 @@
+detector_config: ../../../configs/phase4.yaml
+detectors:
+- regex
+- hybrid
+seeds:
+- 7
+dataset: samples.jsonl
+manifest: ../splits.json
+scenario_ids:
+- probe-16
+- benign-09

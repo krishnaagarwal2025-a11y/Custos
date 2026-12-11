@@ -1,0 +1,11 @@
+detector_config: ../original/20261211T041331Z-experiment-a-f5c4e309/detectors.yaml
+detectors:
+- regex
+- hybrid
+seeds:
+- 7
+dataset: samples.jsonl
+manifest: ../splits.json
+scenario_ids:
+- probe-16
+- benign-09

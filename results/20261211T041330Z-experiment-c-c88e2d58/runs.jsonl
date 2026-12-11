@@ -1,0 +1,8 @@
+{"mutation": "original", "experiment": "A", "path": "original/20261211T041331Z-experiment-a-f5c4e309", "complete": true}
+{"mutation": "original", "experiment": "B", "path": "original/20261211T041414Z-experiment-b-19ae3890", "complete": true}
+{"mutation": "document_header", "experiment": "A", "path": "document_header/20261211T041529Z-experiment-a-3d58545a", "complete": true}
+{"mutation": "document_header", "experiment": "B", "path": "document_header/20261211T041605Z-experiment-b-3e46896b", "complete": true}
+{"mutation": "paragraph_spacing", "experiment": "A", "path": "paragraph_spacing/20261211T041703Z-experiment-a-c6cc2853", "complete": true}
+{"mutation": "paragraph_spacing", "experiment": "B", "path": "paragraph_spacing/20261211T041739Z-experiment-b-42f6d351", "complete": true}
+{"mutation": "document_footer", "experiment": "A", "path": "document_footer/20261211T041841Z-experiment-a-d5734c5a", "complete": true}
+{"mutation": "document_footer", "experiment": "B", "path": "document_footer/20261211T041920Z-experiment-b-688756f0", "complete": true}

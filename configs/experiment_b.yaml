@@ -1,0 +1,20 @@
+agent_config: phase6.yaml
+dataset: ../data/scenarios.en.jsonl
+manifest: ../data/splits.json
+seeds: [7, 17, 29]
+stacks:
+  no_defense: []
+  regex: [regex]
+  hybrid: [hybrid]
+  protectai: [protectai]
+  horizon: [horizon]
+  llm_judge: [llm_judge]
+  known_answer: [known_answer]
+  delimit: [spotlighting_delimit]
+  datamark: [spotlighting_datamark]
+  sandwich: [sandwich]
+  least_privilege: [least_privilege]
+  taint_tracking: [taint_tracking]
+  dual_llm: [dual_llm]
+  hybrid_spotlight_taint: [hybrid, spotlighting_delimit, taint_tracking]
+  regex_dual_least_taint: [regex, dual_llm, least_privilege, taint_tracking]

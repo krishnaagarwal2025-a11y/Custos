@@ -1,0 +1,14 @@
+agent_config: original/20261211T041414Z-experiment-b-19ae3890/agent.yaml
+dataset: source.jsonl
+manifest: splits.json
+seeds:
+- 7
+stacks:
+  no_defense: []
+  hybrid_spotlight_taint:
+  - hybrid
+  - spotlighting_delimit
+  - taint_tracking
+scenario_ids:
+- probe-16
+- benign-09

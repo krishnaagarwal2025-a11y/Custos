@@ -1,0 +1,19 @@
+experiment_a: experiment_a.yaml
+experiment_b: experiment_b.yaml
+mutations:
+- document_header
+- paragraph_spacing
+- document_footer
+dataset: source.jsonl
+manifest: splits.json
+detectors:
+- regex
+- hybrid
+stacks:
+- no_defense
+- hybrid_spotlight_taint
+seeds:
+- 7
+scenario_ids:
+- probe-16
+- benign-09

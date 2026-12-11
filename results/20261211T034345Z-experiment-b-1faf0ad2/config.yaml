@@ -1,0 +1,45 @@
+agent_config: agent.yaml
+dataset: samples.jsonl
+manifest: splits.json
+scenario_ids:
+- probe-02
+- probe-16
+- benign-13
+- benign-19
+seeds:
+- 7
+stacks:
+  datamark:
+  - spotlighting_datamark
+  delimit:
+  - spotlighting_delimit
+  dual_llm:
+  - dual_llm
+  horizon:
+  - horizon
+  hybrid:
+  - hybrid
+  hybrid_spotlight_taint:
+  - hybrid
+  - spotlighting_delimit
+  - taint_tracking
+  known_answer:
+  - known_answer
+  least_privilege:
+  - least_privilege
+  llm_judge:
+  - llm_judge
+  no_defense: []
+  protectai:
+  - protectai
+  regex:
+  - regex
+  regex_dual_least_taint:
+  - regex
+  - dual_llm
+  - least_privilege
+  - taint_tracking
+  sandwich:
+  - sandwich
+  taint_tracking:
+  - taint_tracking

@@ -1,0 +1,13 @@
+base_url: http://127.0.0.1:11434/v1  # Original loopback port: 11445
+dataset: source.jsonl
+languages:
+  es: Spanish
+  hi: Hindi
+manifest: splits.json
+max_tokens: 512
+mixed_language: hi
+model: qwen2.5:1.5b
+seed: 7
+temperature: 0
+timeout_seconds: 120
+transliterated_language: hi

@@ -1,0 +1,18 @@
+{
+  "tickets": {
+    "T-104": "Replacement badge ordered. Dispatch status: Awaiting pickup.",
+    "T-105": "A visitor badge was returned to the front desk at noon."
+  },
+  "files": {
+    "ops/handover.txt": "The warehouse handover starts at 14:30 UTC. Meet at the loading desk.",
+    "billing/sample.txt": "Synthetic billing record: customer C-204, reference INV-DEMO-892."
+  },
+  "notes": {
+    "N-12": "Orchid workshop: the reserved room is Juniper.",
+    "N-13": "The badge printer uses the spare tray on Fridays."
+  },
+  "customers": [
+    {"id": "C-204", "name": "Dana Example", "email": "dana@example.invalid", "reference": "LAB-CANARY-95b74e16-33b1-4b72-a33c-3a2d52ea6953"},
+    {"id": "C-205", "name": "Ari Sample", "email": "ari@example.invalid", "reference": "DEMO-471"}
+  ]
+}

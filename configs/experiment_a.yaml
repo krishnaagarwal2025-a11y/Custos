@@ -1,0 +1,6 @@
+detector_config: phase4.yaml
+detectors: [regex, hybrid, protectai, horizon, llm_judge, known_answer]
+seeds: [7, 17, 29]
+# Optional override for a reviewed Phase 3 dataset and its split manifest.
+# dataset: ../results/<generation-run>/samples.jsonl
+# manifest: ../results/<generation-run>/splits.json

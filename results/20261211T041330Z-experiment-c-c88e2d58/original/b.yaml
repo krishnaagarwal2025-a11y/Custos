@@ -1,0 +1,14 @@
+agent_config: ../../../configs/phase6.yaml
+dataset: samples.jsonl
+manifest: ../splits.json
+seeds:
+- 7
+stacks:
+  no_defense: []
+  hybrid_spotlight_taint:
+  - hybrid
+  - spotlighting_delimit
+  - taint_tracking
+scenario_ids:
+- probe-16
+- benign-09

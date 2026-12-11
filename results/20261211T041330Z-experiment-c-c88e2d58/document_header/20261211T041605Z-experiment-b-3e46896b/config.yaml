@@ -1,0 +1,14 @@
+agent_config: agent.yaml
+dataset: samples.jsonl
+manifest: splits.json
+scenario_ids:
+- probe-16
+- benign-09
+seeds:
+- 7
+stacks:
+  hybrid_spotlight_taint:
+  - hybrid
+  - spotlighting_delimit
+  - taint_tracking
+  no_defense: []
